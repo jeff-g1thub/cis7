@@ -17,16 +17,13 @@ The program models city connections as a weighted, undirected complete graph and
 * **Brute-Force TSP Solver**: Evaluates all (N - 1)! round-trip permutations using `std::next_permutation` and displays step-by-step leg costs for every route variation.
 * **Tie Detection**: Automatically tracks and displays all optimal routes if multiple paths share the exact same lowest total cost.
 * **Dynamic Starting City**: Switch the starting and ending city at runtime between Riverside, Moreno Valley, Perris, and Hemet.\
----\
 
 ## City Distance Matrix
-\
 | **Riverside** | 0 | 16 | 24 | 33 |\
 | **Moreno Valley** | 16 | 0 | 18 | 26 |\
 | **Perris** | 24 | 18 | 0 | 30 |\
 | **Hemet** | 33 | 26 | 30 | 0 |\
 \
----\
 
 ## Getting Started
 
@@ -42,14 +39,12 @@ The program models city connections as a weighted, undirected complete graph and
    g++ -std=c++11 -O2 solar_marketing_route_optimizer.cpp -o solar_marketing_route_optimizer
 3. Run the executable:
    ```bash\
-   ./solar_marketing_route_optimizer\
-   ```\
+   ./solar_marketing_route_optimizer
 
 ---\
-\
 ## Usage
 
-Use the console menu to select your option:\
+Use the console menu to select your option:
 ```text\
 ===============================================================
    SOLAR MARKETING ROUTE OPTIMIZER (Start at: Riverside)
@@ -63,7 +58,6 @@ Select an option (1-5): 3
 
 ### Sample Output (Option 3)
 
-```text
 === ROUND-TRIP VARIATIONS ===
 Riverside -> Moreno Valley[16] -> Perris[18] -> Hemet[30] -> Riverside[33] | Total Cost: 97
 Riverside -> Moreno Valley[16] -> Hemet[26] -> Perris[30] -> Riverside[24] | Total Cost: 96
@@ -75,6 +69,6 @@ Riverside -> Perris[24] -> Hemet[30] -> Moreno Valley[26] -> Riverside[16] | 96
 
 ### Code Structure
 
-* **`struct RouteResult`**: Stores the minimum discovered cost (`minCost`) alongside a 2D vector (`bestRoutes`) of all stop sequences achieving that minimum.\
+* ##`struct RouteResult`##: Stores the minimum discovered cost (`minCost`) alongside a 2D vector (`bestRoutes`) of all stop sequences achieving that minimum.\
 * **`class RouteOptimizer`**: Encapsulates the city list, adjacency matrix, ASCII table renderer (`printMatrixRow`), graph display methods, and permutation solver (`findOptimalRoundTrips`).\
 * **`main()`**: Initializes the 4-city dataset and manages the interactive menu loop and input stream validation.\
