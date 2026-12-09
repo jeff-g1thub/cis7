@@ -22,7 +22,7 @@ The program models city connections as a weighted, undirected complete graph and
 | **Riverside** | 0 | 16 | 24 | 33 |\
 | **Moreno Valley** | 16 | 0 | 18 | 26 |\
 | **Perris** | 24 | 18 | 0 | 30 |\
-| **Hemet** | 33 | 26 | 30 | 0 |\
+| **Hemet** | 33 | 26 | 30 | 0 |
 
 ## Getting Started
 
