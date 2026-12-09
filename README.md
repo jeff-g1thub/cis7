@@ -8,7 +8,7 @@ Date: 12/9/2026\
 \
 This program solves the classic "Traveling Salesperson Problem (TSP)" for regional solar marketing campaigns across four Inland Empire cities in Southern California (**Riverside**, **Moreno Valley**, **Perris**, and **Hemet**).\
 \
-The program models city connections as a weighted, undirected complete graph and evaluates every possible round-trip permutation to identify the lowest-cost route starting and ending at a user-selected hub.\
+The program models city connections as a weighted, undirected complete graph and evaluates every possible round-trip permutation to identify the lowest-cost route starting and ending at a user-selected city.
 
 
 ## Features
@@ -16,7 +16,7 @@ The program models city connections as a weighted, undirected complete graph and
 * **Graph Visualizations**: View city-to-city travel weights as either a dynamically formatted ASCII **Adjacency Matrix** or an **Adjacency List**.
 * **Brute-Force TSP Solver**: Evaluates all (N - 1)! round-trip permutations using `std::next_permutation` and displays step-by-step leg costs for every route variation.
 * **Tie Detection**: Automatically tracks and displays all optimal routes if multiple paths share the exact same lowest total cost.
-* **Dynamic Starting City**: Switch the starting and ending city at runtime between Riverside, Moreno Valley, Perris, and Hemet.\
+* **Dynamic Starting City**: Switch the starting and ending city at runtime between Riverside, Moreno Valley, Perris, and Hemet.
 
 ## City Distance Matrix
 | **Riverside** | 0 | 16 | 24 | 33 |\
@@ -32,7 +32,7 @@ The program models city connections as a weighted, undirected complete graph and
 
 ### Compilation & Execution
 
-1. Clone the repository or save the source code as `main.cpp`.
+1. Clone the repository or save the source code as `solar_marketing_route_optimizer.cpp`.
 2. Compile the program using `g++`:
    ```bash\
    g++ -std=c++11 -O2 solar_marketing_route_optimizer.cpp -o solar_marketing_route_optimizer
