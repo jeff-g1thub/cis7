@@ -59,6 +59,10 @@ Select an option (1-5): 3
 === ROUND-TRIP VARIATIONS ===
 Riverside -> Moreno Valley[16] -> Perris[18] -> Hemet[30] -> Riverside[33] | Total Cost: 97
 Riverside -> Moreno Valley[16] -> Hemet[26] -> Perris[30] -> Riverside[24] | Total Cost: 96
+Riverside -> Perris[24] -> Moreno Valley[18] -> Hemet[26] -> Riverside[33] | Total Cost: 101
+Riverside -> Perris[24] -> Hemet[30] -> Moreno Valley[26] -> Riverside[16] | Total Cost: 96
+Riverside -> Hemet[33] -> Moreno Valley[26] -> Perris[18] -> Riverside[24] | Total Cost: 101
+Riverside -> Hemet[33] -> Perris[30] -> Moreno Valley[18] -> Riverside[16] | Total Cost: 97
 
 === LOWEST COST / SHORTEST ROUND TRIP(S) ===
 Riverside -> Moreno Valley[16] -> Hemet[26] -> Perris[30] -> Riverside[24] | 96
