@@ -23,7 +23,6 @@ The program models city connections as a weighted, undirected complete graph and
 | **Moreno Valley** | 16 | 0 | 18 | 26 |\
 | **Perris** | 24 | 18 | 0 | 30 |\
 | **Hemet** | 33 | 26 | 30 | 0 |\
-\
 
 ## Getting Started
 
@@ -40,8 +39,7 @@ The program models city connections as a weighted, undirected complete graph and
 3. Run the executable:
    ```bash\
    ./solar_marketing_route_optimizer
-
----\
+---
 ## Usage
 
 Use the console menu to select your option:
