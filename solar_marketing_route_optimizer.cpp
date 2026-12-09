@@ -194,32 +194,3 @@ int main() {
     }
 }
 
-/**
-The statement while (next_permutation(stops.begin(), stops.end())); is the condition
-at the end of a do-while loop that automatically rearranges the stops vector into
-every possible order (permutation) until all combinations have been tested.
-
-1. The Function (next_permutation)
-	• takes a range of elements (stops.begin() to stops.end()) and rearranges them
-	 in-place into the next lexicographically greater order (like counting upward
-	 or alphabetical order).
-	• Because stops starts sorted as {1, 2, 3}, each call rearranges it to the next sequence:
-		• Pass 1: {1, 2, 3} (Initial order before next_permutation runs)
-		• Pass 2: {1, 3, 2}
-		• Pass 3: {2, 1, 3}
-		• Pass 4: {2, 3, 1}
-		• Pass 5: {3, 1, 2}
-		• Pass 6: {3, 2, 1}
-2. The Return Value (true vs. false)
-	• true: Returned whenever a next larger arrangement exists. The loop repeats using
-	  the newly rearranged stops vector.
-	• false: Returned once the vector reaches its highest possible order ({3, 2, 1}) and
-	  wraps back around to the lowest order ({1, 2, 3}). This signals that all 3! = 6
-	  permutations are complete, terminating the loop.
-3. Why a do-while Loop is Required
-	• Using do { ... } while (...) ensures the code processes {1, 2, 3} first, then advances
-	  to the remaining 5 permutations on subsequent iterations.
-
-Note: Because next_permutation stops when it reaches descending order, the starting vector must
-always be sorted in ascending order—like {1, 2, 3} to guarantee every permutation is visited.
-**/
