@@ -172,6 +172,9 @@ int main() {
                 break;
             }
             case 4: {
+    			cout << "\n===============================================================\n";
+    			cout << "   SOLAR MARKETING ROUTE OPTIMIZER - Change starting city \n";
+    			cout << "===============================================================\n";
             	for (size_t i=0; i < cityCount; i++)
 					cout << "   " << i+1 << ". " << cities[i] << endl;
 				cout << "   Select new starting city (1-" << cityCount << "): ";
