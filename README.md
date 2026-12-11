@@ -13,9 +13,9 @@ The program models city connections as a weighted, undirected complete graph and
 
 ## Features
 
-* **Graph Visualizations**: View city-to-city travel weights as either a dynamically formatted ASCII **Adjacency Matrix** or an **Adjacency List**.
-* **Brute-Force TSP Solver**: Evaluates all (N - 1)! round-trip permutations using `std::next_permutation` and displays step-by-step leg costs for every route variation.
-* **Tie Detection**: Automatically tracks and displays all optimal routes if multiple paths share the exact same lowest total cost.
+* **Graph Visualizations**: View city-to-city travel weights as a formatted ASCII matrix **Adjacency Matrix** or as an **Adjacency List**.
+* **Brute-Force TSP Solver**: Evaluates all (N - 1)! round-trip permutations using `next_permutation` and displays step-by-step leg costs for every route variation.
+* **Tie Detection**: Tracks and displays optimal routes if multiple paths share the exact same lowest total cost.
 * **Variable Starting City**: Change the starting and ending city between Riverside, Moreno Valley, Perris, and Hemet.
 
 ## City Distance Matrix
