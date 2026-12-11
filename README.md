@@ -72,6 +72,6 @@ Riverside -> Perris[24] -> Hemet[30] -> Moreno Valley[26] -> Riverside[16] | 96
 
 ### Code Structure
 
-* **`struct RouteResult`**: Stores the minimum discovered cost (`minCost`) combineded wth a vector (`bestRoutes`) of all stop sequences achieving that minimum.
+* **`struct RouteResult`**: Stores the minimum discovered cost (`minCost`) and a vector (`bestRoutes`) to track all stop sequences achieving that minimum.
 * **`class RouteOptimizer`**: A C++ class to implement the adjacency matrix, adjacency list, and permutation solver (`findOptimalRoundTrips`).
 * **`main()`**: Initializes the 4-city dataset and manages the interactive menu.
