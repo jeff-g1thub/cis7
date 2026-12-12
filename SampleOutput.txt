@@ -1,0 +1,69 @@
+===============================================================
+   SOLAR MARKETING ROUTE OPTIMIZER (Start at: Riverside)
+===============================================================
+1. Display Adjacency Matrix
+2. Display Adjacency List
+3. Display Routes & Optimal Paths
+4. Change Starting City (Current: Riverside)
+5. Exit
+Select an option (1-5): 1
+
+=== ADJACENCY MATRIX ===
++---------------+-----------+---------------+--------+-------+
+|               | Riverside | Moreno Valley | Perris | Hemet |
++---------------+-----------+---------------+--------+-------+
+| Riverside     | 0         | 16            | 24     | 33    |
+| Moreno Valley | 16        | 0             | 18     | 26    |
+| Perris        | 24        | 18            | 0      | 30    |
+| Hemet         | 33        | 26            | 30     | 0     |
++---------------+-----------+---------------+--------+-------+
+
+===============================================================
+   SOLAR MARKETING ROUTE OPTIMIZER (Start at: Riverside)
+===============================================================
+1. Display Adjacency Matrix
+2. Display Adjacency List
+3. Display Routes & Optimal Paths
+4. Change Starting City (Current: Riverside)
+5. Exit
+Select an option (1-5): 2
+
+=== ADJACENCY LIST ===
+Riverside -> [Moreno Valley: 16] [Perris: 24] [Hemet: 33] 
+Moreno Valley -> [Riverside: 16] [Perris: 18] [Hemet: 26] 
+Perris -> [Riverside: 24] [Moreno Valley: 18] [Hemet: 30] 
+Hemet -> [Riverside: 33] [Moreno Valley: 26] [Perris: 30] 
+
+===============================================================
+   SOLAR MARKETING ROUTE OPTIMIZER (Start at: Riverside)
+===============================================================
+1. Display Adjacency Matrix
+2. Display Adjacency List
+3. Display Routes & Optimal Paths
+4. Change Starting City (Current: Riverside)
+5. Exit
+Select an option (1-5): 3
+
+=== ROUND-TRIP VARIATIONS ===
+Riverside -> Moreno Valley[16] -> Perris[18] -> Hemet[30] -> Riverside[33] | Total Cost: 97
+Riverside -> Moreno Valley[16] -> Hemet[26] -> Perris[30] -> Riverside[24] | Total Cost: 96
+Riverside -> Perris[24] -> Moreno Valley[18] -> Hemet[26] -> Riverside[33] | Total Cost: 101
+Riverside -> Perris[24] -> Hemet[30] -> Moreno Valley[26] -> Riverside[16] | Total Cost: 96
+Riverside -> Hemet[33] -> Moreno Valley[26] -> Perris[18] -> Riverside[24] | Total Cost: 101
+Riverside -> Hemet[33] -> Perris[30] -> Moreno Valley[18] -> Riverside[16] | Total Cost: 97
+
+=== LOWEST COST / SHORTEST ROUND TRIP(S) ===
+Riverside -> Moreno Valley[16] -> Hemet[26] -> Perris[30] -> Riverside[24] | 96
+Riverside -> Perris[24] -> Hemet[30] -> Moreno Valley[26] -> Riverside[16] | 96
+
+===============================================================
+   SOLAR MARKETING ROUTE OPTIMIZER (Start at: Riverside)
+===============================================================
+1. Display Adjacency Matrix
+2. Display Adjacency List
+3. Display Routes & Optimal Paths
+4. Change Starting City (Current: Riverside)
+5. Exit
+Select an option (1-5): 5
+Exiting program. Goodbye!
+
