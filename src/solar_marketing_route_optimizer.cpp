@@ -28,7 +28,7 @@ void printMatrixRow(const string& label, const vector<string>& cells) const {
         border += string(city.length() + 2, '-') += "+";
 
     if (label.empty()) cout << border << endl;
-
+    
     cout << "| " << left << setw(labelWidth - 1) << label << "|";
     for (size_t i = 0; i < cells.size(); ++i)
         cout << " " << setw(cities[i].length() + 1) << cells[i] << "|";
@@ -103,7 +103,7 @@ public:
         return result;
     }
 
-	void printOptimalRoutes(const RouteResult& result, int startIdx = 0) const {
+	void printOptimalRoutes(const RouteResult& result, int startIdx) const {
 		cout << "\n=== LOWEST COST / SHORTEST ROUND TRIP(S) ===\n";
 		for (const auto& route : result.bestRoutes) {
 			int prevIdx = startIdx;
@@ -121,61 +121,58 @@ public:
 			cout << " | " << totalCost << endl;
     	}
 	}
-
 };
 
 int main() {
-	vector<string> cities = {
-		"Riverside", "Moreno Valley", "Perris", "Hemet"
-	};
+	vector<string> cities = { "Riverside", "Moreno Valley", "Perris", "Hemet" };
 	size_t cityCount = cities.size();
-	int startCityIdx = 0; // Default: Riverside
+	int startCityIdx = 0;				// Default: Riverside
 
-    vector<vector<int>> adjMatrix = {
-        { 0, 16, 24, 33}, // Riverside
-        {16,  0, 18, 26}, // Moreno Valley
-        {24, 18,  0, 30}, // Perris
-        {33, 26, 30,  0}  // Hemet
-    };
+	vector<vector<int>> adjMatrix = {
+		{ 0, 16, 24, 33}, 				// Riverside
+		{16,  0, 18, 26}, 				// Moreno Valley
+		{24, 18,  0, 30}, 				// Perris
+		{33, 26, 30,  0}  				// Hemet
+	};
     
 	RouteOptimizer optimizer(cities, adjMatrix);
-    int choice = 0;
+	int choice = 0;
 
 	while (true) {
-    	cout << "\n===============================================================\n";
-    	cout << "   SOLAR MARKETING ROUTE OPTIMIZER (Start at: " << cities[startCityIdx] << ")\n";
-    	cout << "===============================================================\n";
-    	cout << "1. Display Adjacency Matrix\n";
-    	cout << "2. Display Adjacency List\n";
-    	cout << "3. Display Routes & Optimal Paths\n";
-    	cout << "4. Change Starting City (Current: " << cities[startCityIdx] << ")\n";
-    	cout << "5. Exit\n";
-    	cout << "Select an option (1-5): ";
+		cout << "\n===============================================================\n";
+		cout << "   SOLAR MARKETING ROUTE OPTIMIZER (Start at: " << cities[startCityIdx] << ")\n";
+		cout << "===============================================================\n";
+		cout << "1. Display Adjacency Matrix\n";
+		cout << "2. Display Adjacency List\n";
+		cout << "3. Display Routes & Optimal Paths\n";
+		cout << "4. Change Starting City (Current: " << cities[startCityIdx] << ")\n";
+		cout << "5. Exit\n";
+		cout << "Select an option (1-5): ";
 
     	if (!(cin >> choice)) {
-        	cin.clear();
-        	cin.ignore(10000, '\n');
-        	cout << "Invalid input. Please enter a number between 1 and 5.\n";
-        	continue;
-    	}
+			cin.clear();
+			cin.ignore(10000, '\n');
+			cout << "Invalid input. Please enter a number between 1 and 5.\n";
+			continue;
+		}
     	
     	switch (choice) {
             case 1:
 				optimizer.displayAdjacencyMatrix();
-                break;
+				break;
             case 2:
 				optimizer.displayAdjacencyList();
-                break;
+				break;
             case 3: {
-                RouteResult result = optimizer.findOptimalRoundTrips(startCityIdx);
-                optimizer.printOptimalRoutes(result, startCityIdx);
-                break;
-            }
-            case 4: {
-    			cout << "\n===============================================================\n";
-    			cout << "   SOLAR MARKETING ROUTE OPTIMIZER - Change starting city \n";
-    			cout << "===============================================================\n";
-            	for (size_t i=0; i < cityCount; i++)
+				RouteResult result = optimizer.findOptimalRoundTrips(startCityIdx);
+				optimizer.printOptimalRoutes(result, startCityIdx);
+				break;
+			}
+			case 4: {
+				cout << "\n===============================================================\n";
+				cout << "   SOLAR MARKETING ROUTE OPTIMIZER - Change starting city \n";
+				cout << "===============================================================\n";
+				for (size_t i=0; i < cityCount; i++)
 					cout << "   " << i+1 << ". " << cities[i] << endl;
 				cout << "   Select new starting city (1-" << cityCount << "): ";
 				int cityChoice;
@@ -193,7 +190,6 @@ int main() {
 				return 0;
 			default:
 				cout << "Invalid choice. Please select 1-5.\n";
-        }
-    }
+		}
+	}
 }
-
